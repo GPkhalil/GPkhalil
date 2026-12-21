@@ -122,9 +122,6 @@ Always open to collaborations in **environmental science, geospatial ML/DL, phys
   <a href="mailto:khalil@greenpraxis.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.self.so/khalil-chouikri-y38xd5" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/>
-  </a>
 </p>
 
 ---
